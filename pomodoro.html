@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="pomodoro.css">
+</head>
+<body>
+
+    <h1>Pomodoro Timer</h1>
+
+    <label>Number of Pomodoros:</label>
+    <input type="number" id="pomodoros" value="4" min="1" max="40"><br><br>
+
+    <label>Work Duration (minutes):</label>
+    <input type="number" id="workTime" value="25" min="1" max="60"><br><br>
+
+    <label>Break Duration (minutes):</label>
+    <input type="number" id="breakTime" value="5" min="1" max="60"><br><br>
+
+    <button id="startBtn">Start</button>
+    <button id="resetBtn">Reset</button>
+
+    <h2 id="status">Press Start</h2>
+    <h1 id="timer">00:00</h1>
+
+    <div id="tomatoRow"> </div>
+
+    <h2>How to use the Pomodoro Timer</h2>
+
+    <img src="pomodoro.avif" 
+        alt="Pomodoro instructions"
+        width="400">
+ 
+     <script src="pomodoro.js"></script>
+
+</body>
+</html>
